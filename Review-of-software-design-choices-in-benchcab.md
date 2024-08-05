@@ -33,7 +33,7 @@ Negatives:
 
 
 
-Likely to move to a minimal conda environment in `xp65` (ACCESS MED Analysis Environments)
+Moving to a minimal conda environment would solve the negatives but impact the access.
 
 **Implemented in python**
 
