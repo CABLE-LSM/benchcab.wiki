@@ -5,13 +5,15 @@ Positives:
 - Prevents model developers from improperly amending the test suite - prevents bespoke testing in long lived development branches.
 - Allows for testing multiple branches of CABLE which have diverged.
 - Potential for extending the testing framework to other models including the coupled model.
-- Model outputs are written in a location outside the model repository and cannot be mistakenly commited to the remote repository.
 - Can be used for testing changes to model configurations as well as source code changes.
 
 Negatives:
 
 - Being an external package means benchcab infrastructure can become out of sync with the main CABLE repository. Significant changes to model configurations require separate updates to benchcab.
 
+Alternatives approaches:
+
+- The CABLE benchcab tests could be maintained in the CABLE repository (similar to the design of pytest unit tests).
 
 **Packaged with `conda`**
 
