@@ -53,10 +53,11 @@ Negatives:
 Positives:
 
 - Prioritise the needs of the CABLE developers.
+- Allowed for a faster release of the tool to the CABLE community.
 
 Negatives:
 
-- This has resulted in design choices which prevent it from being model agnostic.
+- Design is currently not model agnostic and will take work to port the system to other models.
 
 
 **Initially designed to function only on Gadi**
@@ -69,11 +70,9 @@ Positives:
 
 Negatives:
 
-- This has resulted in design choices which prevent it from being portable. For example, dependence on modules, environment variables, system `git` or `svn`, system PBS, `payu` (only works on Gadi).
+- Design is currently not portable and will take work to port the system to other machines. For example, dependence on modules, environment variables, system `git` or `svn`, system PBS, `payu` (only works on Gadi).
 - Results in complex unit tests which require mocking system dependencies.
 - Unable to be used inside a continuous integration pipeline.
-
-
 
 **Modular approach to model evaluation via [modelevaluation.org](https://modelevaluation.org/)**
 
